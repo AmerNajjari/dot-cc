@@ -165,8 +165,10 @@
   from = "/AlAsilacx-Roadmap"
   to = "/alasilacx-roadmap/index.html"
   status = 200
+  force = true
 
 [[redirects]]
   from = "/AlAsilacx-Roadmap/"
   to = "/alasilacx-roadmap/index.html"
   status = 200
+  force = true
