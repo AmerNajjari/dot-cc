@@ -151,3 +151,22 @@
   from = "/salma_naddaf"
   to = "/salma-naddaf/"
   status = 301
+
+# AlasilaCX marketing roadmap: locked with a password (tools/lock_page.py in amer-os), so this public
+# repository only holds the encrypted page. Link only, kept out of search, never cached. Built in the
+# client-al-asila repo (design-system/build/roadmap/). The address keeps the capitals Amer chose.
+[[headers]]
+  for = "/alasilacx-roadmap/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
+[[redirects]]
+  from = "/AlAsilacx-Roadmap"
+  to = "/alasilacx-roadmap/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/AlAsilacx-Roadmap/"
+  to = "/alasilacx-roadmap/index.html"
+  status = 200
